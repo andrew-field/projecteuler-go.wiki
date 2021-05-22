@@ -4,4 +4,3 @@ I chose Go because it is an exciting language I wanted to learn. Where speed is 
 
 
 * [The Original Idea](The-Original-Idea)
-* [Library Details](Library-Details)
